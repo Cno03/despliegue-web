@@ -1,0 +1,55 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi CRUD Web</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="contenedor">
+
+        <header>
+            <h1>Mi CRUD Web</h1>
+            <p>Gestiona tus tareas de forma fácil y rápida</p>
+        </header>
+
+        <section class="formulario">
+            <h2 id="titulo">Agregar tarea</h2>
+
+            <form id="formulario">
+                <input type="text" id="tarea" placeholder="Escribe una nueva tarea" required>
+                <button type="submit" id="guardar">Agregar</button>
+            </form>
+        </section>
+
+        <section class="tabla">
+            <h2>Mis tareas</h2>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Tarea</th>
+                        <th>Fecha</th>
+                        <th>Acciones</th>
+                    </tr>
+                </thead>
+
+                <tbody id="lista"></tbody>
+            </table>
+
+            <p id="mensaje">No hay tareas registradas.</p>
+        </section>
+
+        <footer>
+            Mi CRUD Web © 2026
+        </footer>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
